@@ -2,15 +2,15 @@
 
 ## Acces necessaire
 
-Un depot public permet de cloner le code, mais ne permet pas de pousser une branche. Pour pousser directement dans `BendaoudHamza/Hackathon_src`, chaque equipe doit recevoir le role **Write** comme collaborateur GitHub. Il est recommande d'ajouter un seul representant GitHub par equipe.
+Un depot public permet de cloner le code, mais ne permet pas de pousser une branche. Pour pousser directement dans `Ayyadi266/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge`, chaque equipe doit recevoir le role **Write** comme collaborateur GitHub. Il est recommande d'ajouter un seul representant GitHub par equipe.
 
 ## Regle de branche
 
 Chaque equipe cree une branche depuis `main` :
 
 ```powershell
-git clone https://github.com/BendaoudHamza/Hackathon_src.git
-cd Hackathon_src
+git clone https://github.com/Ayyadi266/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge.git
+cd HackShield-Graduate-Hackathon-2026-Data-AI-Challenge
 git checkout -b team-01
 ```
 
